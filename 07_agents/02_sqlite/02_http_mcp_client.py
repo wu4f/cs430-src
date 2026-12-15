@@ -29,7 +29,7 @@ prompt = (
 
 async def run_agent():
     # The transport is inferred from the URL; no ClientSession / initialize() needed.
-    async with MCPAdapter(f"{os.getenv('MCP_URL')}/mcp") as adapter:
+    async with MCPAdapter(os.getenv("MCP_URL")) as adapter:
         tools = await adapter.list_tools()
 
         agent = create_agent(model=llm, tools=tools, system_prompt=prompt)
