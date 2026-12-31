@@ -5,7 +5,7 @@ langchain-text-splitters
 langchain-community
 langchain-chroma
 langchain_google_genai
-fastembed
+fastembed<0.10
 html2text
 grpcio
 chromadb
